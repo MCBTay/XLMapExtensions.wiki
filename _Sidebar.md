@@ -1,3 +1,4 @@
+- [How To Use](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Download Image on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Download-Image-on-Trigger)
   - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
