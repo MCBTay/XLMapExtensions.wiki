@@ -1,4 +1,6 @@
-- Trigger Scripts
-  - Trigger 1
-  - Trigger 2
-  - Trigger 3
+- [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
+  - [Download Image on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Download-Image-on-Trigger)
+  - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
+  - [Player Checkpoint on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Player-Checkpoint-on-Trigger)
+  - [Set Random Object Active/Inactive on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Set-Random-Object-Active-Inactive-on-Trigger)
+  - [Stop Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Stop-Player-on-Trigger)
