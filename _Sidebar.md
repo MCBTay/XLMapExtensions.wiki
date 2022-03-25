@@ -1,6 +1,6 @@
 - [How To Use](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
-  - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Download-Image-on-Trigger)
+  - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
   - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
   - [Player Checkpoint on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Player-Checkpoint-on-Trigger)
   - [Set Random Object Active/Inactive on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Set-Random-Object-Active-Inactive-on-Trigger)
