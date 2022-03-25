@@ -1,7 +1,10 @@
 ![XLmapextensions](https://user-images.githubusercontent.com/99989323/160194685-0c35e1ca-ebe5-4454-953e-cbaaa1cdead9.png)
+___
 
-Welcome to the XLMapExtensions wiki!
+# Welcome to the XLMapExtensions wiki!
+XL Map Extensions are a series of tools to help map makers move Skater XL maps from empty post apocalyptic levels, into fully fleshed out worlds. With these tools and some imagination its possible to create multilevel maps, with storylines, challenges, reward systems and more. 
 
+___
 How do I use these map extensions?  Check out the brief tutorial [here](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions).
 
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts) - Scripts to use with a collision trigger
