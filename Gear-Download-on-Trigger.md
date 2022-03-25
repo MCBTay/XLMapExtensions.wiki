@@ -6,7 +6,7 @@ This allows you to add a url to a trigger that when the skater enters, it will d
 ## Properties
 - **Image Download URL** - This is the URL to download the image from.  Ideally needs to be a direct link to the file.  We had trouble getting Google Drive to work but various image hosting platforms (like Imgur) should be able to give you a direct link.
 - **Download Path** - The path you'd like to download the gear image to.  This path is **relative** to the user's Gear folder (usually `C:\Users\<username>\Documents\SkaterXL\Gear`).  
-  - **Example:** If you enter `Temp` here, the file would be downloaded to `C:\Users\<username>\Documents\SkaterXL\Gear\Temp`.  If you leave this field blank, the file will be downloaded to the root of the user's Gear folder (`C:\Users\mcbtay\Documents\SkaterXL\Gear`).
+  - **Example:** If you enter `Temp` here, the file would be downloaded to `C:\Users\<username>\Documents\SkaterXL\Gear\Temp`.  If you leave this field blank, the file will be downloaded to the root of the user's Gear folder (`C:\Users\<username>\Documents\SkaterXL\Gear`).
 - **Download Filename** - This is the filename to write to disk when saving the image.  Remember to also include the file extension!
 
 ![image](https://user-images.githubusercontent.com/1085747/159531928-204c796b-6f43-418a-a410-9f246884fcde.png)
