@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/MCBTay/XLMapExtensions/wiki)
 - [How To Use](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
