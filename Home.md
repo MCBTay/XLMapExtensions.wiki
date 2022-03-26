@@ -10,6 +10,6 @@ Learning new tools can be frustrating, even intimidating, especially when you re
 We have also taken the time to make this Wiki, so you can easily understand each component, and to provide working examples of how you can use them to add more interactivity to your maps.
 ___
 
-How do I use these map extensions?  Check out the brief tutorial [here](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions).
+To learn how these tools work, you can either select a topic in the sidebar on the right, or follow the tutorial [here](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions).
 
 
