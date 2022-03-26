@@ -1,4 +1,4 @@
-###  [Home](https://github.com/MCBTay/XLMapExtensions/wiki)
+###  [Welcome to XL Map Extensions](https://github.com/MCBTay/XLMapExtensions/wiki)
 Introduction to XLME
 ###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
 Installing XLME 
