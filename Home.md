@@ -7,7 +7,7 @@ XL Map Extensions are a series of tools to help map makers take Skater XL maps f
 ___
 Learning new tools can be frustrating, even intimidating, especially when you realise XLME is group of script components. However these components have been made for everyone to use, no need to read, write ,or understand code. Everything is set up to be drag and drop. 
 
-We have also taken the time to make this Wiki, so you can easily understand each component, and to provide working examples of how you can use them to add more interactivity to your maps.
+We have also taken the time to make this Wiki, so you can easily understand each component, and we will provide working examples of how you can use them to add more interactivity to your maps.
 ___
 
 To learn how these tools work, you can either select a topic in the sidebar on the right, or follow the tutorial [here](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started).
