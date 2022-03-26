@@ -1,5 +1,7 @@
-### [Home](https://github.com/MCBTay/XLMapExtensions/wiki)
-- [How To Use](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
+###  [Home](https://github.com/MCBTay/XLMapExtensions/wiki)
+Introduction to XLME
+###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
+Installing XLME 
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
   - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
