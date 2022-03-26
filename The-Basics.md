@@ -30,5 +30,11 @@ To demonstrate this issue with mesh colliders I have added a mesh collider to on
 
 ![Screenshot_31](https://user-images.githubusercontent.com/99989323/160246766-b1cf5fce-b3ca-4205-baf0-7971a126addf.png)
 
-### Creating an event 
+### Creating an event with XLME and a trigger
+
+In this example we will make an event to teleport the Skater from the trigger collider to a new location.
+
+**_-STEP 1._**  On the trigger in the above example I will add the "Teleport Player On Trigger" component. This can be done in 2 ways, either way works, the choice is yours. The first way is to have the Trigger selected in the hierarchy and dragging the Teleport Player On Trigger component from your assets into the inspector panel. The second way is, whilst the trigger is selected in the hierarchy go to the inspector panel and click on "Add Component". You can then type in the search bar for the teleport component and add it to the trigger.
+
+![Screenshot_32](https://user-images.githubusercontent.com/99989323/160256518-41cad3d3-82b5-4036-bfe5-294bfc7cfc28.png)
 
