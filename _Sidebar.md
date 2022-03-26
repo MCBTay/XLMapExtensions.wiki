@@ -2,8 +2,9 @@
 Introduction to XLME
 ###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started)
 Installing XLME 
-### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
 How to use your map in game
+### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
+
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
   - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
