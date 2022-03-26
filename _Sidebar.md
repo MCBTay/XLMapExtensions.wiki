@@ -6,6 +6,12 @@ Installing XLME
 How to use your map in game
 ### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
 
+What are the XL Map Extensions
+
+What are triggers
+
+
+
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
   - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
