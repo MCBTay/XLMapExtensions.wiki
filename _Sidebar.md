@@ -1,6 +1,6 @@
 ###  [Welcome to XL Map Extensions](https://github.com/MCBTay/XLMapExtensions/wiki)
 Introduction to XLME
-###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/How-to-Use-XLMapExtensions)
+###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started)
 Installing XLME 
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
