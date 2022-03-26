@@ -8,5 +8,4 @@ When you load the DLL into your project you will get this error
 You will need to clear the error in the console and  uncheck these 2 boxes and hit apply. it will reload the DLL with no errors
 ![image](https://user-images.githubusercontent.com/1085747/159537240-b33481ed-c7d5-40cf-b8f8-d74935d143ac.png)
 ### How to use your map in game 
-The components in XLME are custom scripts, which are not native to the games code. This means XLME.DLL needs to be loaded into the game with the map.
-To make it work in game you will need to include a copy of the XLME.DLL with the map and give both the map and DLL the same name. 
+The components in XLME are custom scripts, which are not native to the games code. This means XLME.DLL needs to be loaded into the game much like a mod. To make it work in game you will need XXLMOD3 installed (this mod loads .DLL files into the game) and you must include a copy of the XLME.DLL with the map and give both the map and DLL the same name. 
