@@ -3,12 +3,16 @@ Introduction to XLME
 ###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started)
 Installing XLME 
 
-How to use your map in game
+How to use your map in game?
 ### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
 
-What are the XL Map Extensions
+What are the XL Map Extensions?
 
-What are triggers
+What are triggers?
+
+How to make a trigger?
+
+Creating an event with XLME and a trigger
 
 
 
