@@ -24,9 +24,9 @@ To demonstrate this issue with mesh colliders I have added a mesh collider to on
 
 **How To Make A trigger**
 
-**_STEP 1._**  Place a 3D GameObject in your scene and name it "Trigger". This is what will be used as a trigger. 
+**_-STEP 1._**  Place a 3D GameObject in your scene and name it "Trigger". This is what will be used as a trigger. 
 
-**_STEP 2._**  Scale the Trigger to the correct size. Turn off the mesh renderer (as not to have a random object visible in your map) and check the "Is Trigger" box.
+**_-STEP 2._**  Scale the Trigger to the correct size. Turn off the mesh renderer (as not to have a random object visible in your map) and check the "Is Trigger" box.
 
 ![Screenshot_31](https://user-images.githubusercontent.com/99989323/160246766-b1cf5fce-b3ca-4205-baf0-7971a126addf.png)
 
