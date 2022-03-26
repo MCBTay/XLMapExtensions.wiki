@@ -1,8 +1,32 @@
-### What are the XL Map Extensions 
+### What are the XL Map Extensions? 
 
 XLME is a series of script components that you apply to game objects, to make things happen in your map. 
 
 ![Screenshot_27](https://user-images.githubusercontent.com/99989323/160239701-ea7cbb4e-e4a9-48f1-8224-acf2b0ac179e.png)
 
+But to understand how to use these components, you will need to learn the basics of triggering them, with Unity's trigger system.
 
+### What are triggers?
+
+A trigger is a gameobject with a collider that works like a switch, by either turning something on or off. Instead of the collider stopping the skater (like a collider on a wall would usually do), the trigger collider only triggers an event. 
+
+A trigger collider should be used on primitive collider (Cube, Sphere, Capsule). You can make a mesh collider a trigger by making the collider "Convex". But in the act of making a mesh collider convex, it will alter the shape of your mesh collider, which usually makes the collider not fit the mesh very well. 
+
+To demonstrate this issue with mesh colliders I have added a mesh collider to one of Easy Day's benches so you can see the difference between Non-Convex and Convex Colliders
+ 
+**NON-CONVEX MESH COLLIDER**
+
+![Screenshot_28](https://user-images.githubusercontent.com/99989323/160243844-1a3a6f09-bc20-43a2-bc74-5d602f087d4e.png)
+
+**CONVEX MESH COLLIDER**
+
+![Screenshot_30](https://user-images.githubusercontent.com/99989323/160244064-1dcc059f-e8bb-4e1a-8330-8cc8e9ab2fea.png)
+
+**How To Make A trigger**
+
+**_STEP 1._**  Place a 3D GameObject in your scene and name it "Trigger". This is what will be used as a trigger. 
+
+**_STEP 2._**  Scale the Trigger to the correct size. Turn off the mesh renderer (as not to have a random object visible in your map) and check the "Is Trigger" box.
+
+![Screenshot_31](https://user-images.githubusercontent.com/99989323/160246766-b1cf5fce-b3ca-4205-baf0-7971a126addf.png)
 
