@@ -38,3 +38,16 @@ In this example we will make an event to teleport the Skater from the trigger co
 
 ![Screenshot_32](https://user-images.githubusercontent.com/99989323/160256518-41cad3d3-82b5-4036-bfe5-294bfc7cfc28.png)
 
+**_-STEP 2._**  Rename your trigger to make it easily identifiable, I am naming it "Teleport Trigger". In your hierarchy create a new empty game object and name it "Teleport Spawn Location". Position this gameobject where you would like the skater to teleport to. I have postioned it on top of this building.
+
+![Screenshot_33](https://user-images.githubusercontent.com/99989323/160261666-eb164a47-9086-4dc7-b231-360402ae62e6.png)
+
+**_-STEP 3._**  Select your "Teleport Trigger" in your hierarchy. In the inspector you will see an option to place a gameobject into the "Teleport Player On Trigger" component, into "Location To Teleport. 
+
+![image](https://user-images.githubusercontent.com/99989323/160261842-8697c5e8-ef69-485a-98e3-6588798d988b.png)
+
+ Now drag the "Teleport Spawn Location" gameobject from the hierarchy into the "Location To Teleport" slot in the inspector.
+
+ ![Screenshot_34](https://user-images.githubusercontent.com/99989323/160261942-30b3669d-d132-4e43-8bd2-3c3dbcbea31c.png)
+
+Now when you play this map in game the skater will teleport to the building roof when he skates into the trigger. 
