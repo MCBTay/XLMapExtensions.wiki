@@ -5,6 +5,7 @@ XLME is a series of script components that you apply to game objects, to make th
 ![Screenshot_27](https://user-images.githubusercontent.com/99989323/160239701-ea7cbb4e-e4a9-48f1-8224-acf2b0ac179e.png)
 
 But to understand how to use these components, you will need to learn the basics of triggering them, with Unity's trigger system.
+___
 
 ### What are triggers?
 
@@ -21,14 +22,16 @@ To demonstrate this issue with mesh colliders I have added a mesh collider to on
 **CONVEX MESH COLLIDER**
 
 ![Screenshot_30](https://user-images.githubusercontent.com/99989323/160244064-1dcc059f-e8bb-4e1a-8330-8cc8e9ab2fea.png)
+___
 
-**How To Make A trigger**
+### How To Make A trigger
 
 **_-STEP 1._**  Place a 3D GameObject in your scene and name it "Trigger". This is what will be used as a trigger. 
 
 **_-STEP 2._**  Scale the Trigger to the correct size. Turn off the mesh renderer (as not to have a random object visible in your map) and check the "Is Trigger" box.
 
 ![Screenshot_31](https://user-images.githubusercontent.com/99989323/160246766-b1cf5fce-b3ca-4205-baf0-7971a126addf.png)
+___
 
 ### Creating an event with XLME and a trigger
 
@@ -42,7 +45,7 @@ In this example we will make an event to teleport the Skater from the trigger co
 
 ![Screenshot_33](https://user-images.githubusercontent.com/99989323/160261666-eb164a47-9086-4dc7-b231-360402ae62e6.png)
 
-**_-STEP 3._**  Select your "Teleport Trigger" in your hierarchy. In the inspector you will see an option to place a gameobject into the "Teleport Player On Trigger" component, into "Location To Teleport. 
+**_-STEP 3._**  Select your "Teleport Trigger" in your hierarchy. In the inspector you will see an option to place a gameobject into the "Teleport Player On Trigger" component, into the "Location To Teleport" slot. 
 
 ![image](https://user-images.githubusercontent.com/99989323/160261842-8697c5e8-ef69-485a-98e3-6588798d988b.png)
 
