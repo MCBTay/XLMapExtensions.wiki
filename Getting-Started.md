@@ -26,3 +26,5 @@ To make it work in game you will need XXLMOD3 installed (this mod loads .DLL fil
 
 ![Making the map folder](https://user-images.githubusercontent.com/99989323/160222742-8364ea7e-0f48-4510-885f-d0e3996f8dc1.png)
 
+Continue on to [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics) 
+
