@@ -13,7 +13,7 @@ Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning
 
 ![image](https://user-images.githubusercontent.com/99989323/160445157-a0cedf2f-07b7-49da-a1b6-6e0a2a090be7.png)
 
-**_-Step 2._**  Create a SpawnPoint with the "SpawnPoint Tag". Duplicate the SpawnPoint object to the required amount you would like (I have made 4 SpawnPoints). Make these Spawnpoints children of the "Random SpawnPoints" Gameobject.
+**_-Step 2._**  Create a SpawnPoint with the "SpawnPoint Tag". Duplicate the SpawnPoint object to the required amount you would like (I have made 4 SpawnPoints) and place in locations around your map, where you would like the player to spawn. Make these Spawnpoints children of the "Random SpawnPoints" Gameobject.
 
 ![image](https://user-images.githubusercontent.com/99989323/160451120-72cea7cf-7817-4420-acf1-58a844bfbd0b.png)
 
