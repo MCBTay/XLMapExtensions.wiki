@@ -6,7 +6,7 @@
 - [How to use your map in game?](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started#how-to-use-your-map-in-game)
 ### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
 
-What are the XL Map Extensions?
+- [What are the XL Map Extensions?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#what-are-the-xl-map-extensions)
 
 What are triggers?
 
