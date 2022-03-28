@@ -19,10 +19,3 @@
 - [Random SpawnPoint](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-spawnpoint-component)
 
 - [Stop On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#stop-on-trigger)
-
-- [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
-  - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
-  - [Teleport Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Teleport-Player-on-Trigger)
-  - [Player Checkpoint on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Player-Checkpoint-on-Trigger)
-  - [Set Random Object Active/Inactive on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Set-Random-Object-Active-Inactive-on-Trigger)
-  - [Stop Player on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Stop-Player-on-Trigger)
