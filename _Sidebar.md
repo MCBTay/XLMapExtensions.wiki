@@ -3,7 +3,7 @@
 ###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started)
 - [Installing XLME](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started#installing-xl-map-extensions) 
 
-How to use your map in game?
+- [How to use your map in game?](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started#how-to-use-your-map-in-game)
 ### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
 
 What are the XL Map Extensions?
