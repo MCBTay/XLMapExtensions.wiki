@@ -8,7 +8,7 @@
 
 - [What are the XL Map Extensions?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#what-are-the-xl-map-extensions)
 
-What are triggers?
+- [What are triggers?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#what-are-triggers)
 
 How to make a trigger?
 
