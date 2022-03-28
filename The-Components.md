@@ -59,6 +59,10 @@ This is a useful tool to stop the player going into area they shouldn't. An exam
 
 **_-Step 2._** Add the "Respawn On Trigger" component to the "Respawn Trigger" object.
 
+![image](https://user-images.githubusercontent.com/99989323/160504887-4305eabd-b703-4f81-b6c3-19f6a42533f0.png)
+
 The skater will now return to their session marker when they enter the trigger.
+
+___
 
    
