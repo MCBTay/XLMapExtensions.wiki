@@ -1,7 +1,7 @@
 Here is where we explain what each component does and how to use it. With this knowledge it should give a solid basis to put together some really interesting features in your maps. With a lot of patience and a ton off work its possible to go from making a map, to a full career mode.
 ___
 
-### Random Spawnpoint Component
+### Random Spawnpoint 
 
 This component allows the map creator to place multiple SpawnPoints in their map. When the map is loaded the player randomly spawns to one of these SpawnPoints. 
 
@@ -24,5 +24,12 @@ Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning
 Now each time you load into the map, you will randomly spawn at one of these locations.
 
 ___
+
+### Stop On Trigger
+
+This component allows the map creator to place a trigger that will stop the skater from moving for a set amount of time.
+
+This is a useful tool if you want to stop the skater from moving whilst interacting with an NPC. Also useful if you cut from gameplay to an animated cutscene and don't want to hear the sound of the skater moving around whilst the cutscene is playing.
+
 
 
