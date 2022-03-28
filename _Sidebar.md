@@ -10,7 +10,7 @@
 
 - [What are triggers?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#what-are-triggers)
 
-How to make a trigger?
+- [How to make a trigger?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#how-to-make-a-trigger)
 
 Creating an event with XLME and a trigger
 
