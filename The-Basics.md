@@ -54,3 +54,7 @@ In this example we will make an event to teleport the Skater from the trigger co
  ![Screenshot_34](https://user-images.githubusercontent.com/99989323/160261942-30b3669d-d132-4e43-8bd2-3c3dbcbea31c.png)
 
 Now when you play this map in game the skater will teleport to the building roof when he skates into the trigger. 
+
+___
+
+Continue on to [The Components](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components)
