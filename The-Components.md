@@ -5,7 +5,7 @@ ___
 
 This component allows the map creator to place multiple SpawnPoints in their map. When the map is loaded the player randomly spawns to one of these SpawnPoints. 
 
-Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning in at a random location rather than the 2 ledges at EDHS or the rail at DTLA, could add more variety and help keep spawning into these maps fresh.
+Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning in at a random location rather than the 2 ledges at EDHS or the rail at DTLA, could add more variety and help keep spawning into these maps fresh. You could also combine this with some of the other components to randomise map layouts, or challenges.
 
 **How To Use**
 
@@ -16,5 +16,13 @@ Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning
 **_-Step 2._**  Create a SpawnPoint with the "SpawnPoint Tag". Duplicate the SpawnPoint object to the required amount you would like (I have made 4 SpawnPoints) and place in locations around your map, where you would like the player to spawn. Make these Spawnpoints children of the "Random SpawnPoints" Gameobject.
 
 ![image](https://user-images.githubusercontent.com/99989323/160451120-72cea7cf-7817-4420-acf1-58a844bfbd0b.png)
+
+**_-Step 3._**  Select the "Random SpawnPoints" gameobject in the hierarchy. Then in the inspector on the component drag "SpawnPoint(1)" gameobject into the SpawnPoint input. Next on the SpawnPoint List, in the "Size" box type the amount of spawnpoints you have and press enter. You will now have a number of slots to place your spawnpoints. Drag all of your "SpawnPoint" GameObjects into the boxes. Even though you have already dragged "SpawnPoint(1)" into the slot above this list, you will need to add it here too. 
+
+![image](https://user-images.githubusercontent.com/99989323/160452549-e355aa69-bf12-4af6-ac28-8b292aa0f413.png)
+
+Now each time you load into the map, you will randomly spawn at one of these locations.
+
+___
 
 
