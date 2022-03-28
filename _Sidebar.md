@@ -19,3 +19,5 @@
 - [Random SpawnPoint](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-spawnpoint-component)
 
 - [Stop On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#stop-on-trigger)
+
+- [Respawn On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#respawn-on-trigger)
