@@ -12,7 +12,7 @@
 
 - [How to make a trigger?](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#how-to-make-a-trigger)
 
-Creating an event with XLME and a trigger
+- [Creating an event with XLME and a trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics#creating-an-event-with-xlme-and-a-trigger)
 
 ### [The Components](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components) 
 
