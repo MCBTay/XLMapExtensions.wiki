@@ -9,3 +9,7 @@ Imagine if this was used on a large map Such as Easy Day High, or DTLA. Spawning
 
 **How To Use**
 
+**_-Step 1._**  Create an Empty GameObject in your hierarchy and name it "Random SpawnPoints", then add the "Random SpawnPoints" component to it in the inspector. 
+
+![image](https://user-images.githubusercontent.com/99989323/160445157-a0cedf2f-07b7-49da-a1b6-6e0a2a090be7.png)
+
