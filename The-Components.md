@@ -31,5 +31,18 @@ This component allows the map creator to place a trigger that will stop the skat
 
 This is a useful tool if you want to stop the skater from moving whilst interacting with an NPC. Also useful if you cut from gameplay to an animated cutscene and don't want to hear the sound of the skater moving around whilst the cutscene is playing.
 
+**How To Use**
+
+**_-Step 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to stop. Name this gameobject "Player Stop Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component.
+
+![image](https://user-images.githubusercontent.com/99989323/160484285-5c4ea2d0-914d-44b8-8e2b-ff9e47988262.png)
+
+**_-Step 2._** Add the "Stop On Trigger" component to the "Player Stop Trigger" object. In the inspect set the "Time To Freeze" in the required seconds you wish for the skater to be static. 
+
+![image](https://user-images.githubusercontent.com/99989323/160485332-25faf623-d552-4b20-9294-74ec6a7faab8.png)
+
+The skater will now stop for the set amount of time when he enters the trigger.
+
+___
 
 
