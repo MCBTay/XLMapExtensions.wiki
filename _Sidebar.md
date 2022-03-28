@@ -1,7 +1,7 @@
 ###  [Welcome to XL Map Extensions](https://github.com/MCBTay/XLMapExtensions/wiki)
 - [Introduction to XLME](https://github.com/MCBTay/XLMapExtensions/wiki#welcome-to-the-xlmapextensions-wiki)
 ###  [Getting Started](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started)
-Installing XLME 
+- [Installing XLME](https://github.com/MCBTay/XLMapExtensions/wiki/Getting-Started#installing-xl-map-extensions) 
 
 How to use your map in game?
 ### [The Basics](https://github.com/MCBTay/XLMapExtensions/wiki/The-Basics)
