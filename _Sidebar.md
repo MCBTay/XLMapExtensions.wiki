@@ -16,7 +16,7 @@ Creating an event with XLME and a trigger
 
 ### [The Components](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components) 
 
-- [Random Spawn](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-spawnpoint-component)
+- [Random SpawnPoint](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-spawnpoint-component)
 
 - [Trigger Scripts](https://github.com/MCBTay/XLMapExtensions/wiki/Trigger-Scripts)
   - [Gear Download on Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/Gear-Download-on-Trigger)
