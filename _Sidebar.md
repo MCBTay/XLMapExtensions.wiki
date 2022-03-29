@@ -23,3 +23,5 @@
 - [Respawn On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#respawn-on-trigger)
 
 - [Teleport Player On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#teleport-player-on-trigger)
+
+- [Random Teleport On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-teleport-on-trigger)
