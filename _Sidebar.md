@@ -21,3 +21,5 @@
 - [Stop On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#stop-on-trigger)
 
 - [Respawn On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#respawn-on-trigger)
+
+- [Teleport Player On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#teleport-player-on-trigger)
