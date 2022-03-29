@@ -89,3 +89,7 @@ Now when you play this map in game the skater will teleport to the building roof
 
 ___
    
+### Random Teleport On Trigger
+
+This component allows the map creator to place a trigger that will will teleport the skater from its current location, to a new "random" location determined by the map creator. 
+
