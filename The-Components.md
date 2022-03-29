@@ -65,4 +65,27 @@ The skater will now return to their session marker when they enter the trigger.
 
 ___
 
+### Teleport Player On Trigger
+
+This component allows the map creator to place a trigger that will will teleport the skater from its current location, to a new location determined by the map creator. 
+
+This is a useful tool if you want to get the skater to areas without having to use the pin dropper. An example would be a big map that has bustops, that when the skater goes to a bustop it gets teleported to another bustop, elsewhere in the map.
+
+**How To Use**
+
+**_-STEP 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to teleport from. Name this gameobject "Teleport Player Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component. Add the "TeleportPlayerOnTrigger" component.
+
+![image](https://user-images.githubusercontent.com/99989323/160512616-9d8990a2-d2fe-431f-a699-f97092c6c2e0.png)
+
+**_-STEP 2._**  In your hierarchy create a new empty game object and name it "Teleport Spawn Location". Position this gameobject like you would for a SpawnPoint (**do not** give this a SpawnPoint tag) where you would like the skater to teleport to. I have postioned it on top of this building.
+
+![image](https://user-images.githubusercontent.com/99989323/160513544-5aae97c6-66e2-4c2e-a5ad-849292214ba6.png)
+
+**_-STEP 3._**  Select your "Teleport Player Trigger" in your hierarchy. In the inspector you will see an option to place a gameobject into the "Teleport Player On Trigger" component, into the "Location To Teleport" slot. Now drag the "Teleport Spawn Location" gameobject from the hierarchy into the "Location To Teleport" slot in the inspector.
+
+ ![image](https://user-images.githubusercontent.com/99989323/160513806-83db2c6d-e696-40f4-8b63-056f8f69f205.png)
+
+Now when you play this map in game the skater will teleport to the building roof when he skates into the trigger. 
+
+___
    
