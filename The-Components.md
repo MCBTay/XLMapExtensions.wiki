@@ -124,4 +124,21 @@ This is a useful tool if you have triggers in your maps that are very visible, s
 
 ![image](https://user-images.githubusercontent.com/99989323/161397475-bec4dbf7-b20a-47b6-a44c-6c06a45fc76b.png)
 
+___
 
+### Track Rigidbodies In Replays
+
+This component allows the map creator to have gameobjects with rigidbodies attached that will work in replays as they do during normal gameplay.
+
+This is a useful tool if you want to have gameobjects that can move in the map and want to appear in replays. An example would be some bottles on a ledge that would fall and roll on the floor if the skater would collide with them.
+
+
+**How To Use**
+
+**_-Step 1._**  Add the "Track Rigidbodies In Replays" component to the gameobject with a rigidbody you wish to appear in replays. 
+
+![image](https://user-images.githubusercontent.com/99989323/161398374-68f992bb-dd1f-4615-ae5b-348081769936.png)
+
+Now when you hit this ball in game, it will roll around in replays 
+
+___
