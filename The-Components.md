@@ -114,9 +114,9 @@ ___
 
 ### Disable In Replay
 
-This component allows the map creator to hide specific objects to be hiden during replays.
+This component allows the map creator to have specific objects hidden during replays.
 
-This is a useful tool if you have triggers in your maps that are very visible, such as a glowing marker to show the skater where a trigger is. But you don't want that trigger to visible whilst filming a clip with the replay editor.
+This is a useful tool if you have triggers in your maps that are very visible, such as a glowing marker to show the skater where a trigger is. But you don't want that trigger to be visible whilst filming a clip with the replay editor.
 
 **How To Use**
 
@@ -147,7 +147,7 @@ ___
 
 This component allows the map creator to place a trigger that will "set active" (turn on) a random gameobject that the map creator has included in the map but is not visible to the player.
 
-This is a useful tool if you want to give the player a random selection of game objects. An example would be an indoor skate park that has a trigger to activate differnt layouts. 
+This is a useful tool if you want to give the player a random selection of game objects. An example would be an indoor skate park that has a trigger to activate different layouts. 
 
 **How To Use**
 
@@ -158,6 +158,11 @@ This is a useful tool if you want to give the player a random selection of game 
 **_-STEP 2._**  In your hierarchy select the "Random Active Trigger" gameobject. Go to the inspector, click the game objects drop down arrow on the "SetRandomObjectsActive" component. In the "size" text field type the number of gameobjects that you will use to have a random selection from. 
 
 ![image](https://user-images.githubusercontent.com/99989323/161402777-d271b11d-88cd-4274-beb4-7a0a0a00ba78.png)
+
+**_-Step 3._**  Drag your gameobjects that you want to be used as the randomly activated gameobject, into the slots in the "SetRandomObjectsActive" component. For this demonstration I have used 3 basic 3D objects (Cube, Sphere, Capsule). 
+
+![image](https://user-images.githubusercontent.com/99989323/161403055-7a040113-5838-4169-b5e9-b645afd7a16b.png)
+
 
 
 
