@@ -91,7 +91,7 @@ ___
    
 ### Random Teleport On Trigger
 
-This component allows the map creator to place a trigger that will will teleport the skater from its current location, to a new "random" location determined by the map creator. 
+This component allows the map creator to place a trigger that will teleport the skater from its current location, to a new "random" location determined by the map creator. 
 
 This is a useful tool if you want to get the skater to teleport to random areas without having to use the pin dropper. An example would be the skater makes a lucky dip choice on what area to unlock next in the map.
 
@@ -142,3 +142,24 @@ This is a useful tool if you want to have gameobjects that can move in the map a
 Now when you hit this ball in game, it will roll around in replays 
 
 ___
+
+### Set Random Objects Active
+
+This component allows the map creator to place a trigger that will "set active" (turn on) a random gameobject that the map creator has included in the map but is not visible to the player.
+
+This is a useful tool if you want to give the player a random selection of game objects. An example would be an indoor skate park that has a trigger to activate differnt layouts. 
+
+**How To Use**
+
+**_-STEP 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to teleport from. Name this gameobject "Random Active Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component. Add the "SetRandomObjectsActive" component.
+
+![image](https://user-images.githubusercontent.com/99989323/161402436-dbdf6f40-52cb-4cfa-b4c9-036234d56970.png)
+
+**_-STEP 2._**  In your hierarchy select the "Random Active Trigger" gameobject. Go to the inspector, click the game objects drop down arrow on the "SetRandomObjectsActive" component. In the "size" text field type the number of gameobjects that you will use to have a random selection from. 
+
+![image](https://user-images.githubusercontent.com/99989323/161402777-d271b11d-88cd-4274-beb4-7a0a0a00ba78.png)
+
+
+
+
+
