@@ -93,7 +93,7 @@ ___
 
 This component allows the map creator to place a trigger that will will teleport the skater from its current location, to a new "random" location determined by the map creator. 
 
-This is a useful tool if you want to get the skater to teleport to a random areas without having to use the pin dropper. An example would be the skater makes a lucky dip choice on what area to unlock next in the map.
+This is a useful tool if you want to get the skater to teleport to random areas without having to use the pin dropper. An example would be the skater makes a lucky dip choice on what area to unlock next in the map.
 
 **How To Use**
 
@@ -109,6 +109,12 @@ This is a useful tool if you want to get the skater to teleport to a random area
 
 ![image](https://user-images.githubusercontent.com/99989323/161393208-6e673332-d702-465f-9d7b-7d64c524c976.png)
 
+Now when you play this map in game the skater will teleport to one of the random locations when he skates into the trigger.
 ___
 
 ### Disable In Replay
+
+This component allows the map creator to hide specific objects to be hiden during replays.
+
+This is a useful tool if you have triggers in your maps that are very visible, such as a glowing marker to show the skater where a trigger is. But you don't want that trigger to visible whilst filming a clip with the replay editor.
+
