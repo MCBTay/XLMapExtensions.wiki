@@ -77,7 +77,7 @@ This is a useful tool if you want to get the skater to areas without having to u
 
 ![image](https://user-images.githubusercontent.com/99989323/160512616-9d8990a2-d2fe-431f-a699-f97092c6c2e0.png)
 
-**_-STEP 2._**  In your hierarchy create a new empty game object and name it "Teleport Spawn Location". Position this gameobject like you would for a SpawnPoint (**do not** give this a SpawnPoint tag) where you would like the skater to teleport to. I have postioned it on top of this building.
+**_-STEP 2._**  In your hierarchy create a new empty gameobject and name it "Teleport Spawn Location". Position this gameobject like you would for a SpawnPoint (**do not** give this a SpawnPoint tag) where you would like the skater to teleport to. I have postioned it on top of this building.
 
 ![image](https://user-images.githubusercontent.com/99989323/160513544-5aae97c6-66e2-4c2e-a5ad-849292214ba6.png)
 
@@ -93,3 +93,22 @@ ___
 
 This component allows the map creator to place a trigger that will will teleport the skater from its current location, to a new "random" location determined by the map creator. 
 
+This is a useful tool if you want to get the skater to teleport to a random areas without having to use the pin dropper. An example would be the skater makes a lucky dip choice on what area to unlock next in the map.
+
+**How To Use**
+
+**_-STEP 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to teleport from. Name this gameobject "Random Teleport Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component. Add the "RandomTeleportOnTrigger" component.
+
+![image](https://user-images.githubusercontent.com/99989323/161389742-ab287cf2-9604-4ec7-ac0c-38f9878f621b.png)
+
+**_-STEP 2._**  In your hierarchy create a new empty gameobject and name it "Random Teleport Location". Position this gameobject like you would for a SpawnPoint (**do not** give this a SpawnPoint tag) where you would like the skater to teleport to. Duplicate this gameobject as many times as you wish (I have 3 random teleport locations) and place where you would like the skater to teleport to. 
+
+![image](https://user-images.githubusercontent.com/99989323/161392918-9776cdf8-e6b8-492c-804e-cfa4b4ea1115.png)
+
+**_-STEP 3._**  Select your "Random Teleport Trigger" in your hierarchy. In the inspector you will see a drop down option called "TP Locations". Clicking this will present a text field (Size), here is where you type the number of "Random Teleport Locations". Now drag the "Random Teleport Location" gameobjects from the hierarchy into the newly created "TP Location" slots in the inspector.
+
+![image](https://user-images.githubusercontent.com/99989323/161393208-6e673332-d702-465f-9d7b-7d64c524c976.png)
+
+___
+
+### Disable In Replay
