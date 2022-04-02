@@ -49,7 +49,7 @@ ___
 
 This component allows the map creator to place a trigger, that when the skater enters will return to their session marker.
 
-This is a useful tool to stop the player going into area they shouldn't. An example being if the player is going out of the bounds of the map, they can be returned to their session marker.
+This is a useful tool to stop the player going into an area they shouldn't. An example being if the player is going out of the bounds of the map, they can be returned to their session marker.
 
 **How To Use**
 
