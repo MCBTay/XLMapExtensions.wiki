@@ -118,3 +118,10 @@ This component allows the map creator to hide specific objects to be hiden durin
 
 This is a useful tool if you have triggers in your maps that are very visible, such as a glowing marker to show the skater where a trigger is. But you don't want that trigger to visible whilst filming a clip with the replay editor.
 
+**How To Use**
+
+**_-Step 1._**  Add the "Disable In Replay" component to the gameobject you wish to hide from replays 
+
+![image](https://user-images.githubusercontent.com/99989323/161397475-bec4dbf7-b20a-47b6-a44c-6c06a45fc76b.png)
+
+
