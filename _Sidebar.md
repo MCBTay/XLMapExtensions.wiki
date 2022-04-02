@@ -27,3 +27,5 @@
 - [Random Teleport On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#random-teleport-on-trigger)
 
 - [Disable In Replay](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#disable-in-replay)
+
+- [Track Rigidbodies In Replay](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#track-rigidbodies-in-replays)
