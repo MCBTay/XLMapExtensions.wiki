@@ -29,3 +29,5 @@
 - [Disable In Replay](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#disable-in-replay)
 
 - [Track Rigidbodies In Replay](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#track-rigidbodies-in-replays)
+
+- [Set Random Objects Active](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#set-random-objects-active)
