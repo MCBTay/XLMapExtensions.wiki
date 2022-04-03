@@ -163,6 +163,11 @@ This is a useful tool if you want to give the player a random selection of game 
 
 ![image](https://user-images.githubusercontent.com/99989323/161403055-7a040113-5838-4169-b5e9-b645afd7a16b.png)
 
+**_-Step 4._**  You must select each gameobject that you want to randomly activate and uncheck the setactive box in the inspector 
+
+![image](https://user-images.githubusercontent.com/99989323/161405550-02163b55-b625-4c8e-b050-afb6833e617a.png)
+
+Now when the skater enters the trigger, it will setactive one of the 3d shapes. 
 
 
 
