@@ -151,7 +151,7 @@ This is a useful tool if you want to give the player a random selection of game 
 
 **How To Use**
 
-**_-STEP 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to teleport from. Name this gameobject "Random Active Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component. Add the "SetRandomObjectsActive" component.
+**_-STEP 1._**  Create a 3D object to use as a trigger and place in the map where you wish the player to turn on random game objects. Name this gameobject "Random Active Trigger". In the inspector turn off the mesh renderer and check "Is Trigger" on the collider component. Add the "SetRandomObjectsActive" component.
 
 ![image](https://user-images.githubusercontent.com/99989323/161402436-dbdf6f40-52cb-4cfa-b4c9-036234d56970.png)
 
