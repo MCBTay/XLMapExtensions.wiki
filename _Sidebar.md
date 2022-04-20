@@ -33,3 +33,5 @@
 - [Set Random Objects Active](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#set-random-objects-active)
 
 - [Download Gear On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#download-gear-on-trigger)
+
+- [Trick Detection](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#trick-detection)
