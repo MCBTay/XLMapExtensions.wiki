@@ -35,3 +35,5 @@
 - [Download Gear On Trigger](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#download-gear-on-trigger)
 
 - [Trick Detection](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#trick-detection)
+
+- [Player Reference](https://github.com/MCBTay/XLMapExtensions/wiki/The-Components#player-reference)
