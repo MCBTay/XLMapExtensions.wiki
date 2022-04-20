@@ -169,6 +169,13 @@ This is a useful tool if you want to give the player a random selection of game 
 
 Now when the skater enters the trigger, it will randomly setactive one of the 3d shapes. 
 
+___
+
+### Download gear on trigger
+___
+
+### Trick Detection
+
 
 
 
